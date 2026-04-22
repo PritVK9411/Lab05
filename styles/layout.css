@@ -1,0 +1,111 @@
+/* Override the hover effect from lab04.css */
+aside:hover {
+    display: block;
+}
+
+/* Make menu paragraphs display inline */
+.menu { 
+    display: inline-block;
+    border: 4px solid;
+    margin: 1px;
+    background-color: white;
+    border-color: lightgray;
+    border-radius: 1px;
+
+}
+
+aside{ 
+    border: 2px solid #333;
+    margin: 1em;
+    padding: 1em;
+    background-image: url("images/fade.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 30%;
+    float: right;
+    box-shadow: 10px 10px 5px;
+}
+
+/* Style header element */
+header {
+    border: 1px solid darkgray;
+    margin: 0.5em;
+    padding: 0.5em;
+    background-color: lightgray;
+    text-align: center;
+}
+
+/* Style footer border (top only, double, 4px, custom color) */
+footer {
+    border-top: 4px double;
+    clear: both;
+}
+
+/* Style sections for layout*/
+#lists {
+    float: left;
+    width: 48%;
+}
+
+#tables {
+    float: right;
+    width: 48%;
+}
+
+table, th, td {
+    border: 1px solid;
+}
+
+#hyperlinks {
+    clear: both;
+    float: left;
+}
+
+#images {
+    float: right;
+    width: 48%;
+}
+
+figure {
+    border: 2px solid;
+}
+
+/* Group sections for consistant width and alignment */
+#lists, #tables, #images {
+    text-align: center;
+    width: 48;
+}
+
+/* Fix list alignment */
+ol, ul, dl {
+    text-align: left;
+}
+
+/* Set minimum width for article */
+article {
+    min-width: 30em;
+}
+
+/* Style footer paragrpahs */
+footer p {
+    display: inline-block;
+    width: 33%;
+}
+
+footer p:first-child {
+    float: left;
+}
+
+footer p:nth-child(2) {
+    text-align: center;
+}
+
+footer p:last-child {
+    float: right;
+    text-align: right;
+}
+
+/* Center tables */
+table {
+    margin: 0 auto;
+}
